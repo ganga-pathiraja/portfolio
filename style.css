@@ -118,13 +118,6 @@ nav ul li a:hover {
   box-shadow: 0 0 20px #00bfff, 0 0 40px #ff00ff;
 }
 .glow-circle img {
-  display: block;
-  width: 400px;
-  height: 400px;
-  border-radius: 50%;
-  border: 5px solid black;
-  object-fit: cover;
-  object-position: center;
 }
 
 /* Section Title */
